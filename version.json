@@ -1,5 +1,5 @@
 {
-  "url": "https://github.com/alloydeway/ziplyric-updates/releases/download/v1.0.1/ZipLyricStudio-Setup-v1.0.1.exe",
-  "versi": "1.0.1",
-  "catatan": "ZipLyric Studio v1.0.1 — pembaruan pertama yang dikirim lewat Update di dalam aplikasi.\r\nIsi paket perbaikan v1.0.x: Kotak Kata bergerak per kata mengikuti nyanyian; baris sebelum/sesudah hanya tampil di gaya Karaoke; font pilihan langsung tampil di pratinjau dan hasil render; posisi lirik dan visualizer bisa digeser (drag di pratinjau atau slider X/Y); label versi mengikuti file versi resmi; perbaikan error \"Sinkron GAGAL\" sesudah transkrip selesai; notifikasi update otomatis dengan unduh dan pasang dari dalam aplikasi."
+  "versi": "1.0.2",
+  "url": "https://github.com/alloydeway/ziplyric-updates/releases/download/v1.0.2/ZipLyrics-Studio-Setup-v1.0.2.exe",
+  "catatan": "ZipLyrics-Studio v1.0.2 — nama baru + Efek Suasana!\r\nMulai versi ini namanya ZipLyrics-Studio (dulu: ZipLyric Studio), dengan nama shortcut \"ZipLyrics Studio\". Ini hanya ganti nama tampilan: lisensi, proyek, dan semua datamu di folder data yang sama tetap utuh, dan update berjalan seperti biasa.\r\nBARU: Tab \"Efek\" di bilah samping — tiga lapisan atmosfer prosedural yang tampil sama persis di pratinjau dan hasil render: Asap (kabut tipis naik perlahan), Api (nyala kecil menari di tepi bawah), dan Awan Berjalan (gumpalan lembut hanyut menyamping). Masing-masing punya saklar + pengatur intensitas sendiri, digambar dari noise komputer (bukan stok video), dibuat sekali lalu disimpan di cache. Semua mati secara bawaan: tanpa dinyalakan, render sama seperti sebelumnya.\r\nSelain itu: kolom file lagu & background kini hanya menampilkan nama file (path lengkap tetap dipakai aplikasi & tampil sebagai tooltip)."
 }
