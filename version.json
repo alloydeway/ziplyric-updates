@@ -1,1 +1,5 @@
-{"versi": "1.0.0", "url": "https://github.com/alloydeway/ziplyric-updates/releases/download/v1.0.0/ZipLyricStudio-Setup-v1.0.0.exe", "catatan": "Versi 1.0.0 - Kotak Kata per kata, font aktif di pratinjau & render, posisi lirik/visualizer bisa digeser, notif update dalam aplikasi."}
+{
+  "catatan": "ZipLyric Studio v1.0.0 — build perbaikan: gaya Kotak Kata kini berkotak per kata mengikuti nyanyian; baris sebelum/sesudah hanya tampil di gaya Karaoke; font pilihan kini benar-benar dipakai di pratinjau dan hasil render; posisi lirik dan visualizer bisa diseret langsung di pratinjau (atau lewat slider X/Y); label versi di aplikasi membaca file VERSION; ada notifikasi update di dalam aplikasi dengan unduh & jalankan installer langsung; dan perbaikan bug \"Sinkron GAGAL\" palsu — sinkron yang berhasil di server tidak lagi dilaporkan gagal hanya karena elemen tampilan tidak ditemukan, tabel timing selalu tampil.",
+  "versi": "1.0.0",
+  "url": "https://github.com/alloydeway/ziplyric-updates/releases/download/v1.0.0/ZipLyricStudio-Setup-v1.0.0.exe"
+}
